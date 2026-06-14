@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fusion-ai-sdk"
+version = "1.0.4"
+description = "AI SDK which has capabilities to interact with Google Gemini / OpenAI / Ollama APIs for LLM calls"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" } # Or whichever license you are using
+authors = [
+    { name = "Shreyas Banagar", email = "shreyasbanagar7@gmail.com" },
+    { name = "Ayishwarya Swami", email = "swamiayishwarya@gmail.com" }
+]
+dependencies = [
+    "google-genai>=1.57.0",
+    "ollama>=0.6.1",
+    "openai>=2.15.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+]
+
+# (Optional) Help users find your package on PyPI
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+]
+
+# (Optional) Add links to your repository or documentation
+[project.urls]
+Homepage = "https://github.com/shreyasbgr/fusion-ai-sdk"
+Repository = "https://github.com/shreyasbgr/fusion-ai-sdk.git"
+
+[dependency-groups]
+dev = [
+    "black>=25.12.0",
+]
